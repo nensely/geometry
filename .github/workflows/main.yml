@@ -5,6 +5,15 @@ on:
   push:
 
 jobs:
+  cons:
+    name: console windows
+    runs-on: windows-latest
+
+    steps:
+      - name: Print message
+        run: |
+          echo "testing qwerty"
+          
   test:
     name: Tests on ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
